@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070036994029",
+    "project_id": "black-chat-app-c910e",
+    "storage_bucket": "black-chat-app-c910e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070036994029:android:017a69de33e9f616f409e4",
+        "android_client_info": {
+          "package_name": "com.example.black_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFk3eamATmIsMqiiTaG2jQcvSTIqC6iMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

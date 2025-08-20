@@ -1,0 +1,8 @@
+flutter_native_splash:
+  color: "#FFECDB"
+  image: "assets/images/logo_image_android_11.png"
+
+  android_12:
+    image: "assets/images/logo_image_android_12.png"
+    color: "#FFECDB"
+    
